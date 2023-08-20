@@ -1,5 +1,3 @@
-# Bitácora Miércoles 16/08
-
 **Nombre:** Sebastián Morales Castillo
 
 **Grupo:** 6
