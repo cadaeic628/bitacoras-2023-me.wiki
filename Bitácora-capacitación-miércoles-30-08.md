@@ -1,4 +1,5 @@
 **Nombre:** Sebastián Morales Castillo
+
 **Grupo:** 6
 
 <img src="https://github.com/cadaeic628/bitacoras-2023-me/assets/113476340/39fa4146-311e-4b80-a1eb-5099dc001d92" alt="pato" width="200"/>
