@@ -8,12 +8,12 @@
 
 ### Actividades
 
-En la semana del miércoles 20 de septiembre se realizó la presentación sobre la inteligencia artificial para coordinar robots y apagar un incendio y sus implicancias éticas del mal uso que se le puede dar a esta tecnología, para la guerra por ejemplo. Luego procedimos a trabajar en el procesamiento de imágenes del duckiebot para que identificara la distancia a la que se encuentra cada objeto, para posteriormente reconocer objetos de otros colores y finalmente calibrar la cámara del robot.
+En la semana del miércoles 20 de septiembre trabajamos con nuestro grupo en la automatización del duckiebot para seguir un pato que tenga en frente, esto es, centrarlo en la cámara.
 
 ### Desafíos
 
-Fue un desafío encontrar el valor perfecto de la distancia focal para que el duckiebot detectara las distancias correctamente. Por lo que primero tratamos de que reconociera distancias y luego calibramos la cámara para tener una distancia focal más fidedigna. Como nos sobró tiempo luego de calibrar la cámara decidimos trabajar en el freno de emergencia enviando la distancia del pato más cercano por un tópico de ROS desde ```cv_template.py``` hasta el archivo que controla el input del joystick, para que cuando detectara un pato por debajo de una distancia umbral (20 cm) frenara automáticamente. Luego nos dimos cuenta que hay que dejar libre los demás movimientos, esto es, el retroceso y doblar, ya que sino el duckiebot no puede moverse más luego de ver un pato. Por último retocamos los movimientos del robot, ya que este no se movía correctamente y a veces le faltaba fuerza para girar en materiales con demasiada fricción como las calles de goma de duckietown.
+Fue un desafío lograr que el duckiebot siga un pato en particular porque la detección de blobs funciona de manera que se detecte más de uno simultáneamente, lo que dificulta seguir a uno en particular. Además, fue complicado elegir los intervalos en el eje X y en el eje Z para que estuviera correctamente centrado el pato, ya que intervalos muy pequeños eran difíciles de centrar por el ruido en los blobs e intervalos muy grandes no centraban correctamente.
 
 ### Aprendizajes
 
-El procesamiento de imágenes por color no es suficiente para detectar correctamente los patos, ya que cae en el error de detectar incorrectamente otros elementos amarillos de la escena, como también en el error de tomar patos como uno solo si estos están demasiado cerca.
+El procesamiento de imágenes por color no es suficiente para detectar correctamente los patos, esta conclusión de la bitácora anterior aplica para esta capacitación, ya que si se mejora el reconocimiento de los patos por IA podemos centrarlo de manera más precisa.
